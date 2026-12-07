@@ -1,8 +1,8 @@
-GREENKVIT – Flower Shop Website
+# GREENKVIT – Flower Shop Website
 
 GREENKVIT is a responsive flower shop website designed to provide users with a simple and enjoyable online shopping experience.
 
-Features
+## Features
 
 - Responsive design for desktop, tablet, and mobile devices
 - Product browsing and categories
@@ -11,13 +11,13 @@ Features
 - Shopping cart functionality
 - Clean and user-friendly interface
 
-Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-Project Structure
+## Project Structure
 
 ```text
 ├── images/
@@ -39,7 +39,7 @@ Project Structure
 └── style.css
 ```
 
-Getting Started
+## Getting Started
 
 1. Clone or download this repository.
 2. Open the project folder.
