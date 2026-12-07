@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | GREENKVIT</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background: #faf5ec;
+            color: #2b1e20;
+            font-family: 'Jost', sans-serif;
+        }
+
+        .checkout-container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 60px auto;
+        }
+
+        h1, h2 {
+            font-family: 'Fraunces', serif;
+            color: #5a1a2b;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            color: #088178;
+        }
+
+        .checkout-layout {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 35px;
+            margin-top: 40px;
+        }
+
+        .checkout-form, .checkout-summary {
+            background: #fffdf9;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d8c9b9;
+            background: #faf5ec;
+            font-family: 'Jost', sans-serif;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #8a9a82;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .checkout-summary {
+            background: #f0e6d4;
+            height: fit-content;
+        }
+
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+
+        .summary-total {
+            border-top: 1px solid #d8c9b9;
+            padding-top: 20px;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .place-order-btn {
+            width: 100%;
+            padding: 15px;
+            background: #088178;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: 'Jost', sans-serif;
+            font-size: 15px;
+            margin-top: 20px;
+        }
+
+        .place-order-btn:hover {
+            background: #8a9a82;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 20px;
+            color: #088178;
+            text-align: center;
+        }
+
+        @media(max-width: 750px) {
+            .checkout-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="checkout-container">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-layout">
+
+            <form class="checkout-form" id="checkout-form">
+
+                <h2>Delivery Information</h2>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <textarea id="address" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Delivery Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes (Optional)</label>
+                    <textarea id="notes"></textarea>
+                </div>
+
+                <button type="submit" class="place-order-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+            <div class="checkout-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="summary-item summary-total">
+                    <span>Total</span>
+                    <span id="checkout-total">0 ETB</span>
+                </div>
+
+                <a href="cart.html" class="back-link">
+                    Return to Cart
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="products.js"></script>
+    <script src="checkout.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
