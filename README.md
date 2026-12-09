@@ -12,6 +12,10 @@ GREENKVIT is a responsive flower shop website designed to make exploring and sho
 - **Shopping Cart:** Add products, manage quantities, and remove items.
 - **Checkout Page:** A dedicated checkout interface.
 - **User-Friendly Interface:** Clean layouts, consistent typography, and an elegant visual design.
+  
+## 🌐 Live Demo
+
+Visit the website: [GREENKVIT Flower Shop]([YOUR_LIVE_WEBSITE_LINK](https://hilinayinager.github.io/greenkvit-flower-shop/))
 
 ## 🛠️ Technologies Used
 
