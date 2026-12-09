@@ -70,7 +70,7 @@ To run the project locally:
 1. Clone this repository:
 
    ```bash
-   git clone (https://github.com/HilinaYinager/greenkvit-flower-shop.git)
+   git clone https://github.com/HilinaYinager/greenkvit-flower-shop.git
    ```
 
 2. Navigate to the project folder.
