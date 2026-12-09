@@ -70,12 +70,14 @@ To run the project locally:
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone (https://github.com/HilinaYinager/greenkvit-flower-shop.git)
    ```
 
 2. Navigate to the project folder.
+   
+   `cd greenkvit-flower-shop`
 
-3. Open `index.html` in your browser.
+4. Open `index.html` in your browser.
 
 ## 🎨 About the Project
 
