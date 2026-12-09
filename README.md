@@ -15,7 +15,7 @@ GREENKVIT is a responsive flower shop website designed to make exploring and sho
   
 ## 🌐 Live Demo
 
-Visit the website: [GREENKVIT Flower Shop]((https://hilinayinager.github.io/greenkvit-flower-shop/))
+Visit the website: [GREENKVIT Flower Shop](https://hilinayinager.github.io/greenkvit-flower-shop/)
 
 ## 🛠️ Technologies Used
 
